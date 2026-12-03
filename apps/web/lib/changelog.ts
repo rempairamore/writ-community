@@ -1,5 +1,8 @@
 // Newest first. Add an entry before every `pnpm release`; CI fails a tag whose version has no entry here.
 export const CHANGELOG: { version: string; notes: string[] }[] = [
+  { version: "0.1.10", notes: [
+    "Looking up a DOI in References asks OpenCitations, then OpenAlex, then doi.org, straight from the browser, and the dialog says where the reference came from. When none knows the DOI, it says what each one answered. DOIs pasted as doi.org links, with \"DOI:\" in front or with special characters are understood.",
+  ] },
   { version: "0.1.9", notes: [
     "The arXiv style is ready: export a paper as an arXiv PDF or LaTeX through rocs, laid out as PRIMEarxiv (paper styles 0.1.1), with numbered references, formula boxes that never float and e-mails on lines of at most 80 characters.",
     "The PDF and the LaTeX now match: on the 5 RASH papers, the LaTeX laid out as the browser's PDF has the same page count (3, 4, 4, 11, 17), every word on the same page and 96–100% of its line ends. The table is in the rocs README.",
