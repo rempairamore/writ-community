@@ -1,5 +1,8 @@
 // Newest first. Add an entry before every `pnpm release`; CI fails a tag whose version has no entry here.
 export const CHANGELOG: { version: string; notes: string[] }[] = [
+  { version: "0.1.11", notes: [
+    "Each server chooses where a DOI lookup gets its reference, and in which order: DOI_SOURCES in .env, from opencitations, openalex and doi.org (unset: all three, in that order). Read when the web app starts, no rebuild; the dialog names the services it asks.",
+  ] },
   { version: "0.1.10", notes: [
     "Looking up a DOI in References asks OpenCitations, then OpenAlex, then doi.org, straight from the browser, and the dialog says where the reference came from. When none knows the DOI, it says what each one answered. DOIs pasted as doi.org links, with \"DOI:\" in front or with special characters are understood.",
   ] },
